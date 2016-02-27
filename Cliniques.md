@@ -6,7 +6,7 @@ Permet d'afficher la clinique à l'`id` demandé.
 
 >Token d'authentification nécessaire
 
-**Aucun paramètres**
+**Aucun paramètre**
 
 ###### Sortie
 Exemple:
