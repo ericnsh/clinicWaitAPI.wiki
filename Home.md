@@ -14,11 +14,11 @@
 
 ##### Cliniques
 - [<code>GET</code> /clinics/:id](https://github.com/ericnsh/clinicWaitAPI/wiki/Cliniques)
+- [<code>POST</code> clinics/:id/waitings/](https://github.com/ericnsh/clinicWaitAPI/wiki/Cliniques#post-clinicsidwaitings)
 
 ##### Files d'attente
-- [<code>POST</code> /waitings/](https://github.com/ericnsh/clinicWaitAPI/wiki/Sign-up)
-- [<code>GET</code> /waitings/:id](https://github.com/ericnsh/clinicWaitAPI/wiki/Sign-up)
-- [<code>DELETE</code> /waitings/:id](https://github.com/ericnsh/clinicWaitAPI/wiki/Sign-up)
+- [<code>GET</code> /waitings/:id](https://github.com/ericnsh/clinicWaitAPI/wiki/Waitings)
+- [<code>DELETE</code> /waitings/:id](https://github.com/ericnsh/clinicWaitAPI/wiki/Waitings#delete-waitingsid)
 
 ##### Utilisateurs
 - [<code>GET</code> /users/:id](https://github.com/ericnsh/clinicWaitAPI/wiki/Utilisateurs)
