@@ -13,7 +13,7 @@
 - [<code>GET</code> /search/clinics](https://github.com/ericnsh/clinicWaitAPI/wiki/Recherche)
 
 ##### Cliniques
-- [<code>GET</code> /clinics/:id](https://github.com/ericnsh/clinicWaitAPI/wiki/Sign-up)
+- [<code>GET</code> /clinics/:id](https://github.com/ericnsh/clinicWaitAPI/wiki/Cliniques)
 
 ##### Files d'attente
 - [<code>POST</code> /waitings/](https://github.com/ericnsh/clinicWaitAPI/wiki/Sign-up)
