@@ -16,7 +16,8 @@ Exemple d'URL `/search/clinics?latitude=46.7752097&longitude=-71.30325359999999`
 **Paramètres facultatifs**
 
 `radius` donne la distance en mètre à couvrir pour la recherche (Valeur par défaut de 3000)
-Exemple pour trouver des clinique à moins de 500m l'URL sera `/search/clinics?latitude=46.7752097&longitude=-71.30325359999999&radius=500`.
+Exemple pour trouver des clinique à moins de 500m l'URL sera:   
+`/search/clinics?latitude=46.7752097&longitude=-71.30325359999999&radius=500`.
 
 >La requête doit être URL encodée [(Comment URL encoder en JavaScript)](http://stackoverflow.com/questions/332872/how-to-encode-a-url-in-javascript)
 
