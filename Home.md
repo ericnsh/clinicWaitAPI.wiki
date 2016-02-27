@@ -10,7 +10,7 @@
 - [<code>GET</code> /token](https://github.com/ericnsh/clinicWaitAPI/wiki/Token-information)
 
 ##### Recherche
-- [<code>GET</code> /search/clinics](https://github.com/ericnsh/clinicWaitAPI/wiki/Sign-up)
+- [<code>GET</code> /search/clinics](https://github.com/ericnsh/clinicWaitAPI/wiki/Recherche)
 
 ##### Cliniques
 - [<code>GET</code> /clinics/:id](https://github.com/ericnsh/clinicWaitAPI/wiki/Sign-up)
