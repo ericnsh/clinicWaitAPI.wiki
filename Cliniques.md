@@ -25,6 +25,8 @@ Exemple:
 }
 ```
 
+
+
 #### <code>POST</code> clinics/:id/waitings
 
 Permet d'ajouter un nouveau patient dans les files d'attente de la clinique spécifiée
