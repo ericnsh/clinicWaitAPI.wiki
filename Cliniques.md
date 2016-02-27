@@ -44,7 +44,7 @@ Exemple:
 
 ```JSON
 {
-    "waiting_id" : "12345"
+    "waiting_id" : "12345",
     "place_id" : "ChIJqzGsQjuRuEwRaDqGFTslk_0",
     "name": "Clinique Santé Voyage à Québec",
     "vicinity": "3165 Chemin Saint-Louis, Ville de Québec",
