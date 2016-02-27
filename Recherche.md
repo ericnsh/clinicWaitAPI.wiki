@@ -8,8 +8,8 @@ Permet de rechercher dans la base de données des cliniques de google.
 
 **Paramètres obligatoires**
 
-`latitude`  la latitude de la position à partir de laquelle on cherche une clinique
-`longitude` la longitude de la position à partir de laquelle on cherche une clinique
+`latitude`  la latitude de la position à partir de laquelle on cherche une clinique.   
+`longitude` la longitude de la position à partir de laquelle on cherche une clinique.
 
 Exemple d'URL `/search/clinics?latitude=46.7752097&longitude=-71.30325359999999`.
 
