@@ -13,7 +13,7 @@ Permet d'afficher la clinique à l'`id` demandé.
 ces paramètres permettrons de déterminer la distance entre la clinique et la position
 
 Exemple d'URLs   
-avec localisation `/clinics/ChIJqzGsQjuRuEwRaDqGFTslk_0?latitude=46.7752097&longitude=-71.30325359999999`   
+`/clinics/ChIJqzGsQjuRuEwRaDqGFTslk_0?latitude=46.7752097&longitude=-71.30325359999999`   
 sans localisation `/clinics/ChIJqzGsQjuRuEwRaDqGFTslk_0`
 
 
@@ -54,7 +54,7 @@ Exemple:
 
 ```JSON
 {
-  "id" : "123456789"
+  "id" : "123456789",
   "clinic_id": "ChIJqzGsQjuRuEwRaDqGFTslk_0",
   "name": "Clinique Santé Voyage à Québec",
   "address": "3165 Chemin Saint-Louis, Ville de Québec, QC G1W 4R4, Canada",
