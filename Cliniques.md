@@ -14,7 +14,7 @@ ces paramètres permettrons de déterminer la distance entre la clinique et la p
 
 Exemple d'URLs   
 `/clinics/ChIJqzGsQjuRuEwRaDqGFTslk_0?latitude=46.7752097&longitude=-71.30325359999999`   
-sans localisation `/clinics/ChIJqzGsQjuRuEwRaDqGFTslk_0`
+sans localisation : `/clinics/ChIJqzGsQjuRuEwRaDqGFTslk_0`
 
 
 ###### Sortie
