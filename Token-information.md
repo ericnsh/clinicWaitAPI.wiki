@@ -1,3 +1,5 @@
+Not supported yet!
+
 ##### <code>GET</code> /token
 
 Cet appel permet de savoir quel est l'utilisateur lié au token fourni. (Utile lorsque que le token est sauvegardé dans un cookie)
