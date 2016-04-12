@@ -12,11 +12,9 @@ Permet d'afficher l'utilisateur à l'`id` demandé.
 ###### Sortie
 Retourne l'utilisateur
 ```JSON
-[
-    {
-        "email": "john.smith@mail.com",
-        "name": "John Smith",
-        "id": "53ec122d27aafe77d8c37b8"
-    }
-]
+{
+  "id": "383ccc20-00e8-11e6-b5b7-0dbb07037bfa",
+  "name": "Yvon Lessoigné",
+  "email": "yvonlessoigne@foo.com"
+}
 ```
