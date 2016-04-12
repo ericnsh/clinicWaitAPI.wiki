@@ -11,6 +11,7 @@
 
 ##### Recherche
 - [<code>GET</code> /search/clinics](https://github.com/ericnsh/clinicWaitAPI/wiki/Recherche)
+- [<code>GET</code> /search/users](https://github.com/ericnsh/clinicWaitAPI/wiki/Recherche#get-searchusers)
 
 ##### Cliniques
 - [<code>GET</code> /clinics/:id](https://github.com/ericnsh/clinicWaitAPI/wiki/Cliniques)
