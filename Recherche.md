@@ -39,3 +39,30 @@ Exemple pour trouver des clinique à moins de 500m l'URL sera:
     }]
 }
 ```
+
+#### <code>GET</code> /search/users
+
+Permet de rechercher dans la base de données des cliniques de google.
+
+###### Entrée (_query parameter_)
+
+>Token d'authentification nécessaire
+
+**Paramètres obligatoires**
+
+`email`  l'adresse email de l'utilisateur recherché.   
+
+Exemple d'URL `/search/users?email=yvonlessoigne@foo.com`.
+
+**Aucun Paramètre**
+
+>La requête doit être URL encodée [(Comment URL encoder en JavaScript)](http://stackoverflow.com/questions/332872/how-to-encode-a-url-in-javascript)
+
+###### Sortie
+```JSON
+{
+  "id": "383ccc20-00e8-11e6-b5b7-0dbb07037bfa",
+  "name": "Yvon Lessoigné",
+  "email": "yvonlessoigne@foo.com"
+}
+```
