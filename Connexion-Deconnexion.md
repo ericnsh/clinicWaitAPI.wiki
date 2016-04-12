@@ -1,3 +1,5 @@
+Not supported yet!
+
 ##### <code>POST</code> /login
 
 Cet appel est nécessaire pour obtenir un `access_token`. Ce token est nécessaire pour tous les appels subséquents au service.
