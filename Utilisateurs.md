@@ -13,9 +13,9 @@ Permet d'afficher l'utilisateur à l'`id` demandé.
 Retourne l'utilisateur
 ```JSON
 {
-    "email": "yvonlessoigne@foo.com",
+    "id": "383ccc20-00e8-11e6-b5b7-0dbb07037bfa",
     "name": "Yvon Lessoigné",
-    "health_insurance_number" : "LESY12345678",
-    "id": "383ccc20-00e8-11e6-b5b7-0dbb07037bfa"
+    "email": "yvonlessoigne@foo.com",   
+    "health_insurance_number" : "LESY12345678"  
 }
 ```
