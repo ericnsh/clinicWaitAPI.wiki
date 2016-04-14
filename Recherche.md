@@ -61,8 +61,9 @@ Exemple d'URL `/search/users?email=yvonlessoigne@foo.com`.
 ###### Sortie
 ```JSON
 {
-  "id": "383ccc20-00e8-11e6-b5b7-0dbb07037bfa",
-  "name": "Yvon Lessoigné",
-  "email": "yvonlessoigne@foo.com"
+    "id": "383ccc20-00e8-11e6-b5b7-0dbb07037bfa",
+    "name": "Yvon Lessoigné",
+    "email": "yvonlessoigne@foo.com",   
+    "health_insurance_number" : "LESY12345678"  
 }
 ```
