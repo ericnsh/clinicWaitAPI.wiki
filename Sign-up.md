@@ -16,7 +16,7 @@ password: String
 {
     "email": "yvonlessoigne@foo.com",
     "name": "Yvon Lessoigné",
-    "health_insurance_number" : "LESY12345678"
+    "health_insurance_number" : "LESY12345678",
     "id": "383ccc20-00e8-11e6-b5b7-0dbb07037bfa"
 }
 ```
